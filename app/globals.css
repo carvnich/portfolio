@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+* {
+	font-family: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-ovo {
+	font-family: var(--font-ovo), ui-serif, Georgia, serif;
+}
+
+.font-outfit {
+	font-family: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+}
